@@ -1422,7 +1422,7 @@ export default function DispatchBoardPage() {
         <div className="db-band">
           <div className="min-w-0">
             <Heading size="page-sm">
-              {t('dispatchBoard.title', { entity: getName('dispatch') })}
+              {t('dispatchBoard.title')}
             </Heading>
             <div className="text-[11.5px] text-fg-muted">{subtitle}</div>
           </div>

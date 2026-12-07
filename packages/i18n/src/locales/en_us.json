@@ -5379,7 +5379,7 @@
       "to": "to",
       "until": "Until"
     },
-    "title": "{{entity}} Board",
+    "title": "Dispatch Board",
     "view": {
       "day": "Day",
       "label": "Time scope",
